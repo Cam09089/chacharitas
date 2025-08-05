@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "80aa5260-84a8-4e20-83fb-89d68d74ea0d"
+      }
+    },
+    "android": {
+      "package": "com.camila2708.chacharitas"
+    }
+  }
+}
